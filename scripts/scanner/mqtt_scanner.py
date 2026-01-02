@@ -15,7 +15,7 @@ def scan():
     client.connect("localhost", 1883)
     client.subscribe("#")
     client.loop_start()
-    time.sleep(10)  # Durata scansione
+    time.sleep(10)
     client.loop_stop()
     
     return {

@@ -1,3 +1,5 @@
 # scripts/requirements.txt
 requests>=2.25.1
 python-dotenv>=0.19.0
+paho-mqtt>=1.6.1
+pymodbus>=3.0.0
